@@ -1,0 +1,18 @@
+{
+  "api": {
+    "gemini": {
+      "api_key": "YOUR_GEMINI_API_KEY_HERE",
+      "model": "gemini-pro",
+      "endpoint": "https://generativelanguage.googleapis.com/v1beta/models"
+    }
+  },
+  "reconciliation": {
+    "default_tolerance": 0.01,
+    "date_format": "YYYY-MM-DD",
+    "currency": "INR"
+  },
+  "demo": {
+    "sample_data_size": 100,
+    "output_format": "csv"
+  }
+}

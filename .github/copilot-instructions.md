@@ -6,9 +6,14 @@ This is a **showcase/demo application** for NBFC (Non-Banking Financial Company)
 ## Project Structure
 ```
 /
-├── NBFC Recon.docx     # Business requirements and process documentation
-├── NBFC Recon.pdf      # PDF version for sharing
-└── ~$FC Recon.docx     # Temporary Office file (ignore)
+├── .github/
+│   └── copilot-instructions.md  # AI agent guidance
+├── config.json                 # API keys and settings (gitignored)
+├── config.template.json         # Configuration template
+├── .gitignore                   # Excludes sensitive files
+├── NBFC Recon.docx             # Business requirements and process documentation
+├── NBFC Recon.pdf              # PDF version for sharing
+└── ~$FC Recon.docx             # Temporary Office file (ignore)
 ```
 
 ## Working with This Project
@@ -22,6 +27,12 @@ This is a **showcase/demo application** for NBFC (Non-Banking Financial Company)
 - **NBFC**: Non-Banking Financial Companies - provide banking services without a banking license
 - **Reconciliation**: Matching and verifying transactions between different data sources
 - **Goal**: Create a simple demo showing reconciliation workflows
+- **AI Integration**: Uses Google Gemini LLM for intelligent data matching and analysis
+
+### Configuration Setup
+- **API Keys**: Stored in `config.json` (gitignored for security)
+- **Template**: Use `config.template.json` as a starting point
+- **Gemini Integration**: Free Gemini Pro model for AI-powered reconciliation features
 
 ### Development Approach for Demo Implementation
 When adding code to demonstrate reconciliation concepts:
